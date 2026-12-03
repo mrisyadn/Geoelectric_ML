@@ -1,5 +1,7 @@
 # Geoelectric_ML
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774815.svg)](https://doi.org/10.5281/zenodo.24774815)
+
 **Comparative Evaluation of Machine Learning Algorithms for Lithology Classification Using Synthetic Electrical Resistivity Survey Data**
 
 *(Perbandingan Algoritma Machine Learning untuk Klasifikasi Litologi Berdasarkan Data Geolistrik Sintetik)*

@@ -22,7 +22,7 @@ repository-code: "https://github.com/mrisyadn/Geoelectric_ML"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-03"
-# doi: "10.5281/zenodo.0000000"   # tambahkan setelah Zenodo menerbitkan DOI
+doi: "10.5281/zenodo.24774815"
 keywords:
   - vertical electrical sounding
   - forward modelling
