@@ -1,0 +1,38 @@
+{
+ "fig18_multiseed_f1_boxplot.png": [
+  "CatBoost",
+  "Decision Tree",
+  "F1-macro (test set)",
+  "LightGBM",
+  "Noise 0%",
+  "Noise 10%",
+  "Noise 20%",
+  "Noise 5%",
+  "Random Forest",
+  "SVM",
+  "Sebaran F1-macro lintas 30 seed independen",
+  "XGBoost"
+ ],
+ "fig19_multiseed_average_ranks.png": [
+  "CatBoost",
+  "Decision Tree",
+  "Friedman: chi2 = 88.7, p = 1.3e-17 (n = 30 seed)",
+  "LightGBM",
+  "Peringkat rerata F1-macro (1 = terbaik)",
+  "Random Forest",
+  "SVM",
+  "XGBoost",
+  "Zona tidak berbeda signifikan dari yang terbaik (CD = 1.38)"
+ ],
+ "fig20_multiseed_robustness_curve.png": [
+  "CatBoost",
+  "Decision Tree",
+  "Degradasi F1-macro terhadap noise (rerata dan CI 95%, 30 seed)",
+  "F1-macro rerata (test set)",
+  "Level noise multiplikatif (%)",
+  "LightGBM",
+  "Random Forest",
+  "SVM",
+  "XGBoost"
+ ]
+}

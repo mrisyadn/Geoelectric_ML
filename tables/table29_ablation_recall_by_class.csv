@@ -1,0 +1,5 @@
+variant,Clay,Sand,Sandstone,Andesite,Granite
+baseline,0.8974,0.381,0.2539,0.3137,0.7258
+no_deep,0.9714,0.6175,0.3891,0.5252,0.9095
+locked_deep,0.8813,0.3561,0.2641,0.328,0.5405
+random_deep_3,0.886,0.3597,0.2473,0.3468,0.7402

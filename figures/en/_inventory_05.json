@@ -1,0 +1,17 @@
+{
+ "fig09_cv_score_heatmap.png": [
+  "CatBoost",
+  "DecisionTree",
+  "F1-macro (CV)",
+  "LightGBM",
+  "RandomForest",
+  "SVM",
+  "Skor CV F1-macro: 6 Algoritma x 5 Dataset\n(RandomizedSearchCV, n_iter=15, cv=3)",
+  "XGBoost",
+  "combined_noise",
+  "noise0",
+  "noise10",
+  "noise20",
+  "noise5"
+ ]
+}

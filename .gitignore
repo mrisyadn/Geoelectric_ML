@@ -1,0 +1,42 @@
+# ============================================================
+# .gitignore - Geoelectric_ML
+# ============================================================
+
+# --- Sistem operasi / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Cache Jupyter / pytest / alat lain ---
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Produk sampingan library (dibuat CatBoost saat training) ---
+catboost_info/
+
+# --- File besar / dapat dibangkitkan ulang: bagikan lewat Zenodo, bukan Git ---
+data/processed/checkpoints/
+data/processed/trained_models_all.pkl
+
+# --- Naskah belum terbit: jangan dipublikasikan sebelum artikel diterima ---
+# (hapus baris di bawah jika kelak ingin menyertakan naskah di repositori)
+paper/
+
+# --- Data lapangan pihak ketiga (Ilorin) ---
+# Dua sumber resmi mencantumkan lisensi berbeda; lihat data/field/ilorin/README_SOURCE.md.
+# Hapus baris di bawah HANYA setelah Anda memastikan lisensi yang berlaku untuk salinan Anda.
+data/field/ilorin/*.xlsx

@@ -1,0 +1,24 @@
+{
+  "title": "Geoelectric_ML: synthetic Schlumberger VES dataset and machine-learning pipeline for lithology classification",
+  "upload_type": "software",
+  "description": "<p>Python code, synthetic 1D Schlumberger vertical electrical sounding (VES) datasets, per-seed results (30 seeds), and analysis notebooks for the study <em>Comparative Evaluation of Machine Learning Algorithms for Lithology Classification Using Synthetic Electrical Resistivity Survey Data</em>.</p><p>Synthetic earth models are generated from Telford resistivity ranges (log-normal sampling) and passed through a validated digital-linear-filter forward model. Six classifiers (Decision Tree, Random Forest, SVM, XGBoost, LightGBM, CatBoost) are compared for five lithologies (Clay, Sand, Sandstone, Andesite, Granite) at 0, 5, 10, and 20% multiplicative noise, with SHAP interpretation, generator-ablation experiments, and a label-free domain-shift test on open field VES data.</p><p>The open field data of Raji and Abdulkadir (2020, doi:10.1016/j.dib.2020.105975) are not redistributed; see data/field/ilorin/README_SOURCE.md.</p>",
+  "creators": [
+    {
+      "name": "Naufal, Muhammad Risyad",
+      "affiliation": "Department of Physics, Faculty of Mathematics and Natural Sciences, Universitas Sriwijaya, Jl. Palembang-Prabumulih Km. 32, Indralaya, South Sumatra 30662, Indonesia.",
+      "orcid": "0009-0001-8573-2782"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "vertical electrical sounding",
+    "forward modelling",
+    "synthetic data",
+    "machine learning",
+    "lithology classification",
+    "explainable AI",
+    "SHAP"
+  ]
+}

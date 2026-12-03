@@ -1,0 +1,52 @@
+{
+ "fig24_field_vs_synthetic_envelope.png": [
+  "AB/2 (m)",
+  "Kurva VES lapangan Ilorin terhadap selubung data sintetik",
+  "Lapangan (85 VES)",
+  "Lapangan, median",
+  "Resistivitas semu (Ω·m)",
+  "Sintetik, median",
+  "Sintetik, persentil 1-99",
+  "Sintetik, persentil 25-75"
+ ],
+ "fig25_field_domain_shift.png": [
+  "(a) Sebaran jarak 1-NN, noise 10%",
+  "(b) Porsi kurva lapangan di luar sebaran",
+  "Fungsi sebaran kumulatif",
+  "Harapan bila lapangan ~ sintetik (5%)",
+  "Jarak 1-NN ke data latih sintetik (log10 Ω·m)",
+  "Kurva lapangan di atas persentil 95 (%)",
+  "Lapangan (85 VES)",
+  "Level noise sintetik pembanding",
+  "Persentil 95 sintetik",
+  "Sintetik held-out (noise 10%)"
+ ],
+ "fig26_field_predicted_class_distribution.png": [
+  "Algoritma",
+  "Andesite",
+  "CatBoost",
+  "Clay",
+  "Decision Tree",
+  "Granite",
+  "Jumlah stasiun VES (dari 85)",
+  "Kelas litologi sintetik terdekat per algoritma (noise latih 10%)",
+  "LightGBM",
+  "Random Forest",
+  "SVM",
+  "Sand",
+  "Sandstone",
+  "Suara mayoritas",
+  "XGBoost"
+ ],
+ "fig27_field_prediction_map.png": [
+  "Andesite (n=3)",
+  "Clay (n=51)",
+  "Easting (min, sesuai berkas sumber)",
+  "Granite (n=6)",
+  "Kelas mayoritas",
+  "Northing (min, sesuai berkas sumber)",
+  "Sand (n=12)",
+  "Sandstone (n=13)",
+  "Sebaran kelas mayoritas per stasiun VES\n(ukuran titik = jumlah algoritma yang sepakat)"
+ ]
+}

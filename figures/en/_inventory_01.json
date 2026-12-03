@@ -1,0 +1,24 @@
+{
+ "fig01_resistivity_distribution_per_class.png": [
+  "Andesite",
+  "Clay",
+  "Distribusi Resistivitas Lapisan Target per Kelas Litologi\n(Sampling Log-Normal, Rentang Telford et al. 1990)",
+  "Frekuensi",
+  "Granite",
+  "Litologi",
+  "Resistivitas Lapisan Target, $\\rho$ (Ω·m)",
+  "Sand",
+  "Sandstone"
+ ],
+ "fig02_layer_count_distribution.png": [
+  "Distribusi Jumlah Lapisan pada Model Geologi Sintetik",
+  "Jumlah Lapisan Model Geologi",
+  "Jumlah Sampel"
+ ],
+ "fig03_resistivity_contrast_distribution.png": [
+  "$\\log_{10}(\\rho_{i+1} / \\rho_i)$",
+  "Ambang ekstrem (50x)",
+  "Distribusi Kontras Resistivitas Antar Lapisan Berurutan",
+  "Frekuensi"
+ ]
+}

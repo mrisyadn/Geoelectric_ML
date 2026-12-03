@@ -1,0 +1,11 @@
+class_a,class_b,bayes_pair_accuracy_bw0.025,bayes_pair_accuracy_bw0.05,ovl_bw0.025,ovl_bw0.05
+Sandstone,Andesite,0.709,0.707,0.582,0.586
+Sand,Sandstone,0.713,0.71,0.574,0.579
+Sand,Andesite,0.851,0.851,0.298,0.298
+Andesite,Granite,0.936,0.933,0.128,0.134
+Clay,Sand,0.972,0.972,0.056,0.056
+Sandstone,Granite,0.979,0.978,0.042,0.044
+Sand,Granite,0.994,0.993,0.012,0.013
+Clay,Sandstone,0.994,0.994,0.011,0.012
+Clay,Andesite,0.999,0.999,0.002,0.002
+Clay,Granite,1.0,1.0,0.0,0.0

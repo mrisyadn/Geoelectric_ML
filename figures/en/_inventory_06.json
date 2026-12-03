@@ -1,0 +1,35 @@
+{
+ "fig10_confusion_matrix_best_per_noise.png": [
+  "Andesite",
+  "Clay",
+  "Confusion Matrix: Algoritma Terbaik per Level Noise (Eksperimen Utama)",
+  "Granite",
+  "Label Sebenarnya",
+  "Prediksi",
+  "Sand",
+  "Sandstone",
+  "noise0\n(SVM, F1=0.512)",
+  "noise10\n(RandomForest, F1=0.492)",
+  "noise20\n(CatBoost, F1=0.457)",
+  "noise5\n(RandomForest, F1=0.501)"
+ ],
+ "fig11_robustness_curve.png": [
+  "Algoritma",
+  "CatBoost",
+  "DecisionTree",
+  "F1-macro (Test Set)",
+  "Kurva Degradasi Performa terhadap Noise\n(Eksperimen Utama: Model Dilatih Terpisah per Level Noise)",
+  "LightGBM",
+  "Noise Level (%)",
+  "RandomForest",
+  "SVM",
+  "XGBoost"
+ ],
+ "fig12_cv_vs_test_comparison.png": [
+  "CV = Test (ideal, no overfitting)",
+  "CV F1-macro (Training, Notebook 5)",
+  "Gap (CV - Test)",
+  "Perbandingan Skor CV vs Test Set\n(30 kombinasi dataset x algoritma)",
+  "Test F1-macro (Notebook 6)"
+ ]
+}

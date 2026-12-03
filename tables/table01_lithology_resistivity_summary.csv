@@ -1,0 +1,6 @@
+Lithology,N Samples,"Rho Min (Telford, Ohm.m)","Rho Max (Telford, Ohm.m)",Sampled Min (Ohm.m),Sampled Median (Ohm.m),Sampled Max (Ohm.m),Reference
+Clay,2000,1.0,100.0,1.0,9.74,100.0,"Telford et al. (1990), Table 5.1"
+Sand,2000,20.0,2000.0,20.0,196.65,2000.0,Telford et al. (1990); Loke (2004)
+Sandstone,2000,50.0,4000.0,50.0,446.92,4000.0,"Telford et al. (1990), disempitkan mengikuti Loke (2004) untuk konteks saturated-to-moderately-weathered sandstone pada kedalaman survei dangkal (lihat catatan modul)"
+Andesite,2000,100.0,10000.0,100.0,1019.84,10000.0,"Telford et al. (1990); Reynolds (2011), weathered-fresh volcanic rock"
+Granite,2000,1000.0,100000.0,1000.0,10149.71,100000.0,"Telford et al. (1990), Table 5.1, weathered-fresh granite"

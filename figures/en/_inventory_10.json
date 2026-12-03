@@ -1,0 +1,25 @@
+{
+ "fig22_ablation_f1_and_andesite_granite.png": [
+  "(a)",
+  "(b)",
+  "Baseline\n(2–4 lapisan)",
+  "F1-macro (rerata 6 algoritma)",
+  "Laju Andesite → Granite (rerata 6 algoritma)",
+  "Lapisan dalam acak\n(3 lapisan)",
+  "Lapisan dalam dikunci\n(3 lapisan)",
+  "Tanpa lapisan dalam\n(2 lapisan)"
+ ],
+ "fig23_ablation_recall_by_class.png": [
+  "Andesite",
+  "Baseline (2–4 lapisan)",
+  "Clay",
+  "Granite",
+  "Kelas sebenarnya",
+  "Lapisan dalam acak (3 lapisan)",
+  "Lapisan dalam dikunci (3 lapisan)",
+  "Recall (rerata seed & algoritma)",
+  "Sand",
+  "Sandstone",
+  "Tanpa lapisan dalam (2 lapisan)"
+ ]
+}

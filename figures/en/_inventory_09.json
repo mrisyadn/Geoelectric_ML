@@ -1,0 +1,11 @@
+{
+ "fig21_permutation_importance_by_layers.png": [
+  "2 lapis",
+  "3 lapis",
+  "4 lapis",
+  "Indeks titik pengukuran AB/2 (1 = 1,5 m ... 20 = 150 m)",
+  "Permutation importance (penurunan F1-macro)",
+  "Semua",
+  "Subset model"
+ ]
+}

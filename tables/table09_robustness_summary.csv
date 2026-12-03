@@ -1,0 +1,7 @@
+Algorithm,F1 @ noise0,F1 @ noise20,Absolute Degradation,Robustness Score
+DecisionTree,0.4668,0.4295,0.0373,0.9201
+LightGBM,0.4971,0.4466,0.0504,0.8986
+XGBoost,0.5044,0.4523,0.0521,0.8967
+CatBoost,0.5106,0.4573,0.0533,0.8956
+RandomForest,0.5047,0.4498,0.0549,0.8912
+SVM,0.512,0.4459,0.0662,0.8708

@@ -1,0 +1,5 @@
+hipotesis,terdukung,bukti
+N1,True,"efek F1 no_deep: 0% = 0.177, 20% = 0.139; DiD = -0.038 [-0.041, -0.035]"
+N2,True,"5%: recall Granite -0.251 [-0.262, -0.240], G->A +0.070 [0.059, 0.081] | 10%: recall Granite -0.238 [-0.249, -0.227], G->A +0.054 [0.046, 0.062] | 20%: recall Granite -0.246; melemah vs 5%: True"
+N3,True,"5%: -0.028 [-0.032, -0.024] | 10%: -0.027 [-0.031, -0.024] | 20%: -0.016 [-0.020, -0.013]"
+N4,False,"Spearman min = 0.60, maks = 1.00 (9 nilai)"

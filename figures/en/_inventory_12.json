@@ -1,0 +1,26 @@
+{
+ "fig28_ablation_noise_f1.png": [
+  "(a)",
+  "(b)",
+  "Baseline (2–4 lapisan)",
+  "F1-macro (rerata 6 algoritma)",
+  "Lapisan dalam acak (3 lapisan)",
+  "Lapisan dalam dikunci (3 lapisan)",
+  "Level noise (%)",
+  "Selisih F1-macro terhadap baseline",
+  "Tanpa lapisan dalam (2 lapisan)"
+ ],
+ "fig29_ablation_noise_granite_andesite.png": [
+  "(a)",
+  "(b)",
+  "(c)",
+  "Baseline (2–4 lapisan)",
+  "Laju Andesite → Granite",
+  "Laju Granite → Andesite",
+  "Lapisan dalam acak (3 lapisan)",
+  "Lapisan dalam dikunci (3 lapisan)",
+  "Level noise (%)",
+  "Recall Granite",
+  "Tanpa lapisan dalam (2 lapisan)"
+ ]
+}

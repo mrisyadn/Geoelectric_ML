@@ -1,0 +1,57 @@
+# requirements.txt
+# ==================
+# Dependency untuk penelitian: Comparative Evaluation of Machine Learning
+# Algorithms for Lithology Classification Using Synthetic Electrical
+# Resistivity Survey Data.
+#
+# Cara instalasi (Google Colab):
+#   !pip install -r requirements.txt
+#
+# Cara instalasi (lokal):
+#   python -m venv venv && source venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Catatan reproducibility: versi library di bawah adalah versi yang
+# digunakan pada saat pengembangan pipeline. Google Colab pre-installs
+# banyak library ini dengan versi tertentu; jika versi Colab berbeda dari
+# yang tercantum di sini, hasil numerik dapat sedikit berbeda (terutama
+# untuk XGBoost/LightGBM/CatBoost yang mengubah default hyperparameter
+# antar versi). Selalu jalankan sel "Reproducibility Log" di tiap notebook
+# untuk mencatat versi aktual yang benar-benar digunakan.
+
+# --- Core scientific computing ---
+numpy>=1.26,<3.0
+pandas>=2.0,<4.0
+scipy>=1.11,<2.0
+
+# --- Visualization ---
+matplotlib>=3.8,<4.0
+plotly>=5.18,<6.0
+
+# --- Machine Learning ---
+scikit-learn>=1.4,<2.0
+xgboost>=3.0,<4.0   # hasil seed-42 direproduksi persis dengan xgboost 3.4.1 (2.1.4 memberi selisih F1 hingga 0,009)
+lightgbm>=4.1,<5.0
+catboost>=1.2,<2.0
+
+# --- Explainable AI ---
+shap>=0.44,<1.0
+
+# --- Utilities ---
+joblib>=1.3,<2.0
+tqdm>=4.66,<5.0
+
+# --- Geophysics (validasi forward modelling, Notebook 2) ---
+# pygimli digunakan HANYA sebagai validator independen untuk memverifikasi
+# implementasi forward modelling VES custom (bukan untuk generate dataset,
+# karena terlalu berat untuk 10.000+ forward run cepat). Opsional tapi
+# sangat dianjurkan untuk menjalankan validasi lengkap di Notebook 2.
+pygimli>=1.5,<2.0
+
+# --- Notebook tooling (opsional, untuk eksekusi/testing lokal) ---
+nbformat>=5.10,<6.0
+jupyter>=1.0,<2.0
+nbconvert>=7.16,<8.0
+
+# --- Testing ---
+pytest>=8.0,<9.0

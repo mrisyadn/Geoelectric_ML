@@ -1,0 +1,7 @@
+,Algorithm,Mean F1-macro (4 noise levels),Mean MCC (4 noise levels),Mean Training Time (s),Robustness Score
+1,RandomForest,0.4867,0.376,178.6,0.8912
+2,CatBoost,0.4848,0.3766,763.1,0.8956
+3,XGBoost,0.4835,0.3673,185.8,0.8967
+4,SVM,0.4822,0.3767,77.7,0.8708
+5,LightGBM,0.4727,0.3606,147.4,0.8986
+6,DecisionTree,0.4478,0.3281,5.7,0.9201

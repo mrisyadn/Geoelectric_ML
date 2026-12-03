@@ -1,0 +1,7 @@
+variant,algorithm,n,mean_diff,ci_low,ci_high,p_wilcoxon,wins,p_holm
+locked_deep,CatBoost,30,-0.012833,-0.028167,0.002,0.16622,12,0.498661
+locked_deep,DecisionTree,30,-0.083833,-0.113502,-0.053583,9.3e-05,6,0.000558
+locked_deep,LightGBM,30,-0.008583,-0.027333,0.010417,0.452663,12,0.905326
+locked_deep,RandomForest,30,-0.036,-0.053083,-0.019917,0.00054,7,0.002698
+locked_deep,SVM,30,0.002833,-0.018,0.022252,0.585632,16,0.905326
+locked_deep,XGBoost,30,0.012167,-0.00325,0.027333,0.105837,19,0.423349

@@ -1,0 +1,8 @@
+metric,variant,reference,noise_a,noise_b,effect_a,effect_b,did,ci_low,ci_high,p_wilcoxon
+f1_macro,no_deep,baseline,5,0,0.16792462,0.17732697,-0.00940235,-0.01206294,-0.00678423,5.7e-07
+f1_macro,no_deep,baseline,10,0,0.15281382,0.17732697,-0.02451315,-0.0272531,-0.02164703,0.0
+f1_macro,no_deep,baseline,20,0,0.13936546,0.17732697,-0.03796151,-0.04072997,-0.03516276,0.0
+recall_Granite,locked_deep,baseline,10,5,-0.23818056,-0.25088889,0.01270833,0.00202778,0.02366736,0.05035254
+granite_to_andesite,locked_deep,baseline,10,5,0.054,0.069875,-0.015875,-0.025875,-0.00593056,0.00403179
+recall_Granite,locked_deep,baseline,20,5,-0.24573611,-0.25088889,0.00515278,-0.00758403,0.01840312,0.50276105
+granite_to_andesite,locked_deep,baseline,20,5,0.04598611,0.069875,-0.02388889,-0.03519479,-0.01293021,0.00025629

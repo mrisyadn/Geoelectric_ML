@@ -1,0 +1,13 @@
+metric,reference,variant,algorithm,n,mean_diff,ci_low,ci_high,p_wilcoxon,wins
+f1_macro,baseline,locked_deep,Mean of algorithms,30,-0.029221,-0.033291,-0.024955,0.0,1
+f1_macro,baseline,no_deep,Mean of algorithms,30,0.177327,0.174085,0.180682,0.0,30
+f1_macro,baseline,random_deep_3,Mean of algorithms,30,0.001216,-0.003066,0.00569,0.583757,15
+f1_macro,random_deep_3,locked_deep,Mean of algorithms,30,-0.030437,-0.034574,-0.02637,0.0,0
+mcc,baseline,locked_deep,Mean of algorithms,30,-0.051979,-0.057196,-0.046456,0.0,0
+mcc,baseline,no_deep,Mean of algorithms,30,0.207428,0.203558,0.211455,0.0,30
+mcc,baseline,random_deep_3,Mean of algorithms,30,0.003096,-0.002234,0.008615,0.32847,17
+mcc,random_deep_3,locked_deep,Mean of algorithms,30,-0.055075,-0.060001,-0.050178,0.0,0
+andesite_to_granite,baseline,locked_deep,Mean of algorithms,30,-0.047667,-0.059126,-0.035944,6e-06,2
+andesite_to_granite,baseline,no_deep,Mean of algorithms,30,-0.165583,-0.174694,-0.156375,2e-06,0
+andesite_to_granite,baseline,random_deep_3,Mean of algorithms,30,-0.026625,-0.039444,-0.013528,0.001053,5
+andesite_to_granite,random_deep_3,locked_deep,Mean of algorithms,30,-0.021042,-0.03657,-0.006139,0.019524,10
